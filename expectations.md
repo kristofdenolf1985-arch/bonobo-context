@@ -45,8 +45,11 @@ See `decisions/2026-11-08-raid-readiness.md`.
 - Prepared: see rule 4.
 - Know the encounter before the pull.
 
-Raid days, number of raids, loot and consumable standards are **open**: see
-`decisions/`.
+- Each week: two 20-man raids and one 40-man raid until new content comes out.
+  10-man groups are organised by members with a lead, plus ad hoc guild runs.
+  See `decisions/2026-12-14-raid-count.md`.
+
+Raid days, loot and consumable standards are **open**: see `decisions/`.
 
 ## Getting better
 
