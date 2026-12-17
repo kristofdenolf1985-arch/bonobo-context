@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyjal Summit · Thursday, 10 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=Oswald:wght@500;600;700&family=Alegreya:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{--night:#151012;--iron:#1f191a;--rivet:#3a2e2c;--bone:#eee4d2;--ash:#b0a28f;--blood:#b8232b;--blood-deep:#7d1419;--ochre:#e0823a;--dusk:#9c7be0;--nameplate:#f4d21f;--orc:#8cbf4f;--f-logo:"Rubik Dirt",Impact,"Arial Black",sans-serif;--f-head:"Oswald","Arial Narrow",Impact,sans-serif;--f-body:"Alegreya",Georgia,"Times New Roman",serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--bone);font-family:var(--f-body);font-size:18px;line-height:1.5;padding-bottom:72px}
+.gutter{padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1116px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+.hero{position:relative;max-width:1180px;margin:0 auto}
+.hero img{display:block;width:100%;aspect-ratio:16/7;object-fit:cover;object-position:center 35%}
+.hero::after{content:"";position:absolute;inset:40% 0 0 0;background:linear-gradient(to bottom,transparent,var(--night))}
+.hero::before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 120px 30px var(--night);z-index:1}
+.intro{position:relative;z-index:2;margin-top:-24px;display:flex;flex-direction:column;gap:12px}
+main{padding-top:48px}
+.plate{font-family:var(--f-head);font-weight:600;font-size:1.1rem;color:var(--nameplate);text-shadow:0 1px 0 #000,0 0 12px rgba(0,0,0,.8)}
+.plate span{color:var(--dusk)}
+h1,h2,h3,h4,p,ul{margin:0}
+h1{font-family:var(--f-logo);font-weight:400;font-size:clamp(2.6rem,7vw,5.2rem);line-height:1;transform:skewX(-7deg);transform-origin:left;text-shadow:3px 3px 0 var(--blood-deep)}
+.lede{font-size:1.15rem;color:var(--ash);max-width:60ch}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px}
+.actions a{font-family:var(--f-head);text-transform:uppercase;letter-spacing:.08em;font-size:.92rem;padding:12px 0}
+.warbanner{font-family:var(--f-head);font-weight:600;letter-spacing:.1em;background:var(--blood);padding:8px 18px 20px;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+section{display:flex;flex-direction:column;gap:16px;min-width:0;scroll-margin-top:16px}
+.eyebrow,h4{font-family:var(--f-head);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--ochre)}
+h2{font-family:var(--f-head);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:1.85rem;line-height:1.1;display:flex;align-items:center;gap:14px;margin-top:-10px}
+h2::after{content:"";flex:1;height:2px;background:linear-gradient(to right,var(--blood),transparent)}
+h3{font-family:var(--f-head);font-weight:500;text-transform:uppercase;letter-spacing:.08em;font-size:1.1rem;margin-bottom:12px}
+.muted,small{color:var(--ash)}.muted{font-size:.95rem;max-width:80ch}small{font-size:.82rem}
+.tag{font-family:var(--f-head);text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;color:var(--dusk);margin-right:6px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.tile{background:var(--iron);border:1px solid var(--rivet);border-top:3px solid var(--ochre);padding:14px 16px;display:flex;flex-direction:column}
+.tile b{font-family:var(--f-head);font-weight:600;font-size:2.1rem;line-height:1.15}
+.tile span{font-family:var(--f-head);text-transform:uppercase;letter-spacing:.12em;font-size:.74rem;color:var(--ash)}
+.scroll{overflow-x:auto;background:var(--iron);border:1px solid var(--rivet);border-top:3px solid var(--ochre)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
+table.wide{min-width:860px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--rivet);font-weight:400;vertical-align:middle}
+tbody tr:last-child>*{border-bottom:0}
+thead th{font-family:var(--f-head);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:.74rem;color:var(--ash)}
+.n{text-align:right}
+.who{display:flex;flex-direction:column;line-height:1.3}.grow{flex:1 1 200px}
+.pill{display:inline-block;font-family:var(--f-head);font-weight:600;text-transform:uppercase;font-size:.7rem;letter-spacing:.1em;padding:1px 8px;border:1px solid currentColor;white-space:nowrap}
+.pill.set{color:var(--orc)}.pill.plan{color:var(--ochre)}.pill.open{color:var(--dusk)}.pill.old{color:var(--ash)}
+.cover{display:flex;flex-direction:column;gap:4px;min-width:84px}.cover small{color:var(--dusk);margin-left:4px}
+.bar{display:block;height:4px;background:var(--rivet);flex:1}.bar span{display:block;height:4px;background:var(--ochre)}.bar .full{background:var(--orc)}
+.up{display:flex;align-items:center;gap:10px;min-width:110px}.up.none{color:var(--dusk)}
+table.debuffs{min-width:640px}table.debuffs th:first-child{width:38%}
+#debuffs h3{margin:8px 0 -4px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px}
+.two>div{min-width:0;display:flex;flex-direction:column;gap:8px}.two h3{margin-bottom:4px}
+details{background:var(--iron);border:1px solid var(--rivet);border-left:3px solid var(--ochre)}
+summary{list-style:none;cursor:pointer;min-height:44px;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:#261f20}
+summary:focus-visible,a:focus-visible{outline:2px solid var(--nameplate);outline-offset:2px}
+.fold summary{justify-content:space-between}.fold .scroll{border:0;border-top:1px solid var(--rivet)}
+.rows{display:flex;flex-direction:column;gap:8px}
+.raider .who b{font-family:var(--f-head);font-weight:600;font-size:1.1rem;letter-spacing:.04em}
+.chev{width:8px;height:8px;border-right:2px solid var(--ochre);border-bottom:2px solid var(--ochre);transform:rotate(-45deg);flex:none}
+details[open]>summary .chev{transform:rotate(45deg)}
+.stat{display:flex;flex-direction:column;align-items:flex-end;min-width:72px;line-height:1.25}
+.stat b{font-family:var(--f-head);font-weight:600;font-size:1.1rem}
+.detail{border-top:1px solid var(--rivet);padding:16px 20px 20px 40px;display:flex;flex-direction:column;gap:18px;font-size:.9rem}
+.detail h4{margin-bottom:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px 32px}
+.detail ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:4px}
+.detail li{display:flex;justify-content:space-between;gap:12px}.detail li small{white-space:nowrap}.never{color:var(--dusk)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--rivet);padding:6px 10px;display:flex;flex-direction:column}
+.chip b{font-family:var(--f-head);font-weight:600;font-size:1.1rem}
+footer{display:flex;align-items:center;gap:14px;font-size:.95rem;color:var(--ash);border-top:1px solid var(--rivet);padding-top:20px}
+footer img{width:44px;height:44px;border-radius:50%;border:2px solid var(--ochre);flex:none}
+a{color:var(--nameplate)}
+@media (max-width:640px){.detail{padding-left:20px}}
+</style>
+<header>
+  <div class="hero"><img src="../../brand/img/bonobo-banner.jpg" alt="The Bonobo chimp in a helmet and a Horde tabard, sitting on red rock in front of Orgrimmar at dusk, with the BONOBO logo"></div>
+  <div class="gutter"><div class="wrap"><div class="intro">
+    <div class="plate">&lt;Bonobo&gt; <span>· Horde · EU PvP · WoW Forever</span></div>
+    <h1>Hyjal Summit</h1>
+    <p class="lede">Thursday, 10 December 2026, 19:57 to 23:07 CET.</p>
+    <div class="actions"><span class="warbanner">3 / 13</span>
+    <a href="https://www.warcraftlogs.com/reports/8vyZTrcQtF3Cg9Rz">Open the log on Warcraft Logs</a><a href="#raiders">Jump to raiders</a><a href="../../">All raid nights</a></div>
+  </div></div></div>
+</header>
+<main class="gutter"><div class="wrap">
+<section id="glance"><div class="eyebrow">The night</div><h2>At a glance</h2>
+<div class="tiles"><div class="tile"><b>3 / 13</b><span>Bosses killed</span></div><div class="tile"><b>19</b><span>Boss pulls</span></div><div class="tile"><b>16</b><span>Wipes</span></div><div class="tile"><b>307</b><span>Deaths</span></div><div class="tile"><b>20</b><span>Raiders</span></div><div class="tile"><b>3h 10m</b><span>19:57 to 23:07 CET</span></div></div>
+<div class="scroll"><table class=""><thead><tr><th scope="col">Boss</th><th scope="col">Result</th><th scope="col" class="n">Pulls</th><th scope="col" class="n">Wipes</th><th scope="col" class="n">Kill time</th><th scope="col" class="n">Deaths</th></tr></thead><tbody>
+<tr><th scope="row"><b>Bandalar, Summit Guardian</b></th><td><span class="pill set">Killed</span></td><td class="n">3</td><td class="n">2</td><td class="n">3:48</td><td class="n">36</td></tr>
+<tr><th scope="row"><b>Old Gloomlurker</b></th><td><span class="pill set">Killed</span></td><td class="n">4</td><td class="n">3</td><td class="n">4:07</td><td class="n">37</td></tr>
+<tr><th scope="row"><b>Gharalis the Abyssal</b></th><td><span class="pill set">Killed</span></td><td class="n">4</td><td class="n">3</td><td class="n">3:52</td><td class="n">63</td></tr>
+<tr><th scope="row"><b>Kathris the Haunted</b></th><td><span class="pill open">Not killed</span></td><td class="n">8</td><td class="n">8</td><td class="n"></td><td class="n">158</td></tr>
+</tbody></table></div>
+<p class="muted"><span class="tag">Not reached</span> Ancient of Decay · Time-Lost Battalion · Sylvestris Dusksong · Anara Chillwind · Elder Minderel · Tracker Stillwind · Council of Thorns · Nythus the Dreambound · The Wild King</p></section>
+<section id="consumables"><div class="eyebrow">Preparation</div><h2>Consumables per raider</h2><p class="muted">What each raider had on as each boss pull started, and what they used during fights. Elixir counts are a lower bound: the log cannot see every elixir.</p><div class="scroll"><table class="wide"><thead><tr><th scope="col">Raider</th><th scope="col">Role</th><th scope="col">Flask</th><th scope="col">Food</th><th scope="col">Weapon</th><th scope="col">Elixirs</th><th scope="col" class="n">Potions</th><th scope="col" class="n">Runes</th><th scope="col" class="n">Stones</th></tr></thead><tbody>
+<tr><th scope="row"><span class="who"><b>Jaw Skater</b><small>Protection Paladin</small></span></th><td><span class="pill plan">tank</span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>16/19</span><span class="bar"><span class="" style="width:84.21052631578948%"></span></span></span></td><td><span class="cover"><span>15/19</span><span class="bar"><span class="" style="width:78.94736842105263%"></span></span></span></td><td><span class="cover"><span>13/19 <small>at least</small></span><span class="bar"><span class="" style="width:68.42105263157895%"></span></span></span></td><td class="n">4</td><td class="n">0</td><td class="n">1</td></tr>
+<tr><th scope="row"><span class="who"><b>Tankz Tankz</b><small>Protection Warrior</small></span></th><td><span class="pill plan">tank</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>16/19 <small>at least</small></span><span class="bar"><span class="" style="width:84.21052631578948%"></span></span></span></td><td class="n">6</td><td class="n">0</td><td class="n">2</td></tr>
+<tr><th scope="row"><span class="who"><b>French Berty</b><small>Holy Paladin</small></span></th><td><span class="pill set">healer</span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>16/19</span><span class="bar"><span class="" style="width:84.21052631578948%"></span></span></span></td><td><span class="cover"><span>10/19</span><span class="bar"><span class="" style="width:52.63157894736842%"></span></span></span></td><td><span class="cover"><span>0/19 <small>at least</small></span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td class="n">10</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Kaydon Longhorn</b><small>Restoration Druid</small></span></th><td><span class="pill set">healer</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>13/19 <small>at least</small></span><span class="bar"><span class="" style="width:68.42105263157895%"></span></span></span></td><td class="n">10</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Klas Bak</b><small>Restoration Shaman</small></span></th><td><span class="pill set">healer</span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>13/19</span><span class="bar"><span class="" style="width:68.42105263157895%"></span></span></span></td><td><span class="cover"><span>10/19 <small>at least</small></span><span class="bar"><span class="" style="width:52.63157894736842%"></span></span></span></td><td class="n">9</td><td class="n">0</td><td class="n">1</td></tr>
+<tr><th scope="row"><span class="who"><b>Lechy Dushu</b><small>Holy Priest</small></span></th><td><span class="pill set">healer</span></td><td><span class="cover"><span>0/19</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td><span class="cover"><span>6/19</span><span class="bar"><span class="" style="width:31.57894736842105%"></span></span></span></td><td><span class="cover"><span>15/19</span><span class="bar"><span class="" style="width:78.94736842105263%"></span></span></span></td><td><span class="cover"><span>3/19 <small>at least</small></span><span class="bar"><span class="" style="width:15.789473684210526%"></span></span></span></td><td class="n">7</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Niaari Nyxx</b><small>Restoration Druid</small></span></th><td><span class="pill set">healer</span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>12/19</span><span class="bar"><span class="" style="width:63.1578947368421%"></span></span></span></td><td><span class="cover"><span>0/19</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td><span class="cover"><span>0/19 <small>at least</small></span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Aggro Holics</b><small>Marksmanship Hunter</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>15/19</span><span class="bar"><span class="" style="width:78.94736842105263%"></span></span></span></td><td><span class="cover"><span>13/19 <small>at least</small></span><span class="bar"><span class="" style="width:68.42105263157895%"></span></span></span></td><td class="n">8</td><td class="n">5</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Aisan Milan</b><small>Arcane Mage</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>16/19</span><span class="bar"><span class="" style="width:84.21052631578948%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>15/19 <small>at least</small></span><span class="bar"><span class="" style="width:78.94736842105263%"></span></span></span></td><td class="n">7</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Brightmir Grimshaw</b><small>Affliction Warlock</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>6/19 <small>at least</small></span><span class="bar"><span class="" style="width:31.57894736842105%"></span></span></span></td><td class="n">2</td><td class="n">0</td><td class="n">10</td></tr>
+<tr><th scope="row"><span class="who"><b>Cozmoh Forever</b><small>Enhancement Shaman</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>15/19 <small>at least</small></span><span class="bar"><span class="" style="width:78.94736842105263%"></span></span></span></td><td class="n">15</td><td class="n">3</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Dev Arum</b><small>Enhancement Shaman</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>12/19 <small>at least</small></span><span class="bar"><span class="" style="width:63.1578947368421%"></span></span></span></td><td class="n">3</td><td class="n">3</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Drzapnsnack Fp</b><small>Shadow Priest</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>12/19 <small>at least</small></span><span class="bar"><span class="" style="width:63.1578947368421%"></span></span></span></td><td class="n">10</td><td class="n">1</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Irob Oneball</b><small>Assassination Rogue</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>18/19 <small>at least</small></span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Koko Nosebiter</b><small>Marksmanship Hunter</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>0/19</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td><span class="cover"><span>18/19 <small>at least</small></span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td class="n">11</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Leska Dk</b><small>Fury Warrior</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>8/19</span><span class="bar"><span class="" style="width:42.10526315789474%"></span></span></span></td><td><span class="cover"><span>10/19</span><span class="bar"><span class="" style="width:52.63157894736842%"></span></span></span></td><td><span class="cover"><span>10/19 <small>at least</small></span><span class="bar"><span class="" style="width:52.63157894736842%"></span></span></span></td><td class="n">1</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Strygor Terrorhowl</b><small>Fury Warrior</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>18/19</span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>14/19 <small>at least</small></span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td class="n">12</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Te Za</b><small>Assassination Rogue</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>9/19 <small>at least</small></span><span class="bar"><span class="" style="width:47.36842105263158%"></span></span></span></td><td class="n">3</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Vleesklak Deadinside</b><small>Arcane Mage</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>14/19</span><span class="bar"><span class="" style="width:73.6842105263158%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>9/19 <small>at least</small></span><span class="bar"><span class="" style="width:47.36842105263158%"></span></span></span></td><td class="n">9</td><td class="n">4</td><td class="n">0</td></tr>
+<tr><th scope="row"><span class="who"><b>Weef Alfa</b><small>Feral Druid</small></span></th><td><span class="pill old">dps</span></td><td><span class="cover"><span>0/19</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td><span class="cover"><span>19/19</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>17/19</span><span class="bar"><span class="" style="width:89.47368421052632%"></span></span></span></td><td><span class="cover"><span>18/19 <small>at least</small></span><span class="bar"><span class="" style="width:94.73684210526316%"></span></span></span></td><td class="n">5</td><td class="n">0</td><td class="n">1</td></tr>
+</tbody></table></div></section>
+<section id="deaths"><div class="eyebrow">What killed us</div><h2>Deaths per boss</h2><div class="scroll"><table class=""><thead><tr><th scope="col">Where</th><th scope="col" class="n">Deaths</th><th scope="col">Most common killing blows</th></tr></thead><tbody>
+<tr><th scope="row"><b>Kathris the Haunted</b></th><td class="n">158</td><td>Malady <small>× 114</small> · Haunt <small>× 15</small> · Tortured Mind <small>× 10</small> · Shrouding Bolt <small>× 8</small></td></tr>
+<tr><th scope="row"><b>Gharalis the Abyssal</b></th><td class="n">63</td><td>Boiling Scream <small>× 21</small> · Melee <small>× 18</small> · Boiling Water <small>× 8</small> · Reeking Miasma <small>× 8</small></td></tr>
+<tr><th scope="row"><b>Old Gloomlurker</b></th><td class="n">37</td><td>Melee <small>× 19</small> · Writhing Agony <small>× 12</small> · Gruesome Wail <small>× 5</small> · Unknown <small>× 1</small></td></tr>
+<tr><th scope="row"><b>Bandalar, Summit Guardian</b></th><td class="n">36</td><td>Melee <small>× 20</small> · Heaven's Wrath <small>× 13</small> · Unknown <small>× 2</small> · Thorns Aura <small>× 1</small></td></tr>
+<tr><th scope="row"><b>Trash</b></th><td class="n">13</td><td>Melee <small>× 8</small> · Heavy Stomp <small>× 4</small> · Mistrot <small>× 1</small></td></tr>
+</tbody></table></div></section>
+<section id="friendly-fire"><div class="eyebrow">Raid-wide</div><h2>Damage to our own</h2><div class="scroll"><table class=""><thead><tr><th scope="col">Ability</th><th scope="col" class="n">Hits</th><th scope="col" class="n">Damage</th><th scope="col" class="n">Absorbed</th></tr></thead><tbody>
+<tr><th scope="row">Fractured Soul</th><td class="n">189</td><td class="n">346k</td><td class="n">2511</td></tr>
+<tr><th scope="row">Reeking Miasma</th><td class="n">944</td><td class="n">256k</td><td class="n">4640</td></tr>
+<tr><th scope="row">Shadow Word: Death</th><td class="n">129</td><td class="n">90k</td><td class="n">11k</td></tr>
+<tr><th scope="row">Hellfire</th><td class="n">188</td><td class="n">44k</td><td class="n">0</td></tr>
+<tr><th scope="row">Boiling Water</th><td class="n">17</td><td class="n">26k</td><td class="n">0</td></tr>
+<tr><th scope="row">Blessing of Sacrifice</th><td class="n">390</td><td class="n">22k</td><td class="n">0</td></tr>
+<tr><th scope="row">Dark Rune</th><td class="n">9</td><td class="n">7850</td><td class="n">0</td></tr>
+<tr><th scope="row">Goblin Sapper Charge</th><td class="n">15</td><td class="n">7431</td><td class="n">0</td></tr>
+<tr><th scope="row">Grounded Electroshock</th><td class="n">109</td><td class="n">5721</td><td class="n">54</td></tr>
+<tr><th scope="row">Demonic Rune</th><td class="n">7</td><td class="n">4629</td><td class="n">757</td></tr>
+<tr><th scope="row">Melee</th><td class="n">41</td><td class="n">4387</td><td class="n">251</td></tr>
+<tr><th scope="row">Arcane Explosion</th><td class="n">5</td><td class="n">1454</td><td class="n">0</td></tr>
+<tr><th scope="row">Whirlwind</th><td class="n">12</td><td class="n">1398</td><td class="n">0</td></tr>
+<tr><th scope="row">Fire Nova</th><td class="n">3</td><td class="n">959</td><td class="n">0</td></tr>
+<tr><th scope="row">Rend</th><td class="n">18</td><td class="n">770</td><td class="n">78</td></tr>
+<tr><th scope="row">Holy Shock</th><td class="n">2</td><td class="n">755</td><td class="n">0</td></tr>
+<tr><th scope="row">Holy Shield</th><td class="n">3</td><td class="n">531</td><td class="n">0</td></tr>
+<tr><th scope="row">Attack</th><td class="n">9</td><td class="n">438</td><td class="n">0</td></tr>
+<tr><th scope="row">Cleave</th><td class="n">4</td><td class="n">409</td><td class="n">43</td></tr>
+<tr><th scope="row">Consecration</th><td class="n">9</td><td class="n">362</td><td class="n">0</td></tr>
+<tr><th scope="row">Dragonbreath Chili</th><td class="n">2</td><td class="n">333</td><td class="n">0</td></tr>
+<tr><th scope="row">Magma Totem</th><td class="n">3</td><td class="n">286</td><td class="n">0</td></tr>
+<tr><th scope="row">Lightning Shield</th><td class="n">1</td><td class="n">226</td><td class="n">0</td></tr>
+<tr><th scope="row">Frostbolt</th><td class="n">1</td><td class="n">223</td><td class="n">0</td></tr>
+<tr><th scope="row">Slam</th><td class="n">2</td><td class="n">205</td><td class="n">0</td></tr>
+<tr><th scope="row">Hellfire Effect</th><td class="n">1</td><td class="n">200</td><td class="n">0</td></tr>
+<tr><th scope="row">Touch of the Grave</th><td class="n">1</td><td class="n">180</td><td class="n">0</td></tr>
+<tr><th scope="row">Deep Wound</th><td class="n">10</td><td class="n">169</td><td class="n">0</td></tr>
+<tr><th scope="row">Thunder Clap</th><td class="n">1</td><td class="n">105</td><td class="n">0</td></tr>
+<tr><th scope="row">Thorns</th><td class="n">2</td><td class="n">25</td><td class="n">0</td></tr>
+</tbody></table></div></section>
+<section id="debuffs"><div class="eyebrow">Raid-wide</div><h2>Raid debuffs</h2><p class="muted">Debuffs that help the whole raid, and how much of each boss kill they were up. Debuffs that only help their caster are left out.</p><h3>More damage on the boss</h3>
+<div class="scroll"><table class="debuffs"><thead><tr><th scope="col">Debuff</th><th scope="col">Bandalar</th><th scope="col">Old Gloomlurker</th><th scope="col">Gharalis the Abyssal</th></tr></thead><tbody>
+<tr><th scope="row"><span class="who"><b>Curse of the Elements</b><small>Reduces Magic resistances by 75. Increases Magic damage taken by 10%.</small></span></th><td><span class="up"><span class="bar"><span class="" style="width:97%"></span></span><span>97%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:97%"></span></span><span>97%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:87%"></span></span><span>87%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Curse of Recklessness</b><small>Decreases armor by 505.</small></span></th><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Faerie Fire</b><small>Decreases armor by 505.</small></span></th><td><span class="up"><span class="bar"><span class="" style="width:95%"></span></span><span>95%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:91%"></span></span><span>91%</span></span></td><td><span class="up"><span class="bar"><span class="full" style="width:100%"></span></span><span>100%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Sunder Armor</b><small>Armor decreased by 450, up to 5 times.</small></span></th><td><span class="up"><span class="bar"><span class="" style="width:93%"></span></span><span>93%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:81%"></span></span><span>81%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:90%"></span></span><span>90%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Expose Armor</b><small>Armor decreased.</small></span></th><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Hunter's Mark</b><small>All attackers gain 90 Ranged Attack Power against this target.</small></span></th><td><span class="up"><span class="bar"><span class="" style="width:97%"></span></span><span>97%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:84%"></span></span><span>84%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:95%"></span></span><span>95%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Judgement of the Crusader</b><small>Increases Holy damage taken by up to 161.</small></span></th><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:97%"></span></span><span>97%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:99%"></span></span><span>99%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Gift of Arthas</b><small>Increases physical damage taken by 8.</small></span></th><td><span class="up"><span class="bar"><span class="" style="width:96%"></span></span><span>96%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:91%"></span></span><span>91%</span></span></td></tr>
+</tbody></table></div>
+<h3>Mana and health back</h3>
+<div class="scroll"><table class="debuffs"><thead><tr><th scope="col">Debuff</th><th scope="col">Bandalar</th><th scope="col">Old Gloomlurker</th><th scope="col">Gharalis the Abyssal</th></tr></thead><tbody>
+<tr><th scope="row"><span class="who"><b>Judgement of Wisdom</b><small>Attacks and spells against the boss have a chance of restoring 59 mana to the attacker.</small></span></th><td><span class="up"><span class="bar"><span class="" style="width:98%"></span></span><span>98%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:99%"></span></span><span>99%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:99%"></span></span><span>99%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Judgement of Light</b><small>Melee attacks against the boss have a chance of healing the attacker for 61.</small></span></th><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td></tr>
+</tbody></table></div>
+<h3>The boss hits less hard</h3>
+<div class="scroll"><table class="debuffs"><thead><tr><th scope="col">Debuff</th><th scope="col">Bandalar</th><th scope="col">Old Gloomlurker</th><th scope="col">Gharalis the Abyssal</th></tr></thead><tbody>
+<tr><th scope="row"><span class="who"><b>Demoralizing Shout</b><small>Reduces melee attack power by 204.</small></span></th><td><span class="up"><span class="bar"><span class="" style="width:39%"></span></span><span>39%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:81%"></span></span><span>81%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:19%"></span></span><span>19%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Demoralizing Roar</b><small>Decreases melee attack power by 204.</small></span></th><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Thunder Clap</b><small>Time between attacks increased by 20%.</small></span></th><td><span class="up"><span class="bar"><span class="" style="width:91%"></span></span><span>91%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:95%"></span></span><span>95%</span></span></td><td><span class="up"><span class="bar"><span class="" style="width:48%"></span></span><span>48%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Curse of Weakness</b><small>Physical damage done reduced by 37.</small></span></th><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Insect Swarm</b><small>Chance to hit with attacks decreased by 2%.</small></span></th><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td></tr>
+<tr><th scope="row"><span class="who"><b>Scorpid Sting</b><small>Chance to hit with attacks reduced by 2%.</small></span></th><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td><td><span class="up none"><span class="bar"><span class="" style="width:0%"></span></span><span>0%</span></span></td></tr>
+</tbody></table></div></section>
+<section id="raiders"><div class="eyebrow">Open a row for the detail</div><h2>Raiders</h2><p class="muted">Damage and healing are on boss kills. Deaths count the whole night.</p><div class="rows"><details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Jaw Skater</b><small>Protection Paladin · item level 60</small></span>
+<span class="pill plan">tank</span><span class="stat"><b>212k</b><small>damage</small></span><span class="stat"><b>53k</b><small>healing</small></span><span class="stat"><b>17</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>73</b><small>Bandalar</small></span><span class="chip"><b>55</b><small>Old Gloomlurker</small></span><span class="chip"><b>73</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Healing Potion / The McWeaksauce Classic</span><small>× 2</small></li><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 2</small></li><li><span>Elixir of the Phalanx</span><small>× 1</small></li><li><span>Wizard Oil</span><small>× 1</small></li><li><span>Major Healthstone</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Swift Judgement</span><small>× 30</small></li><li><span>Hammer of Justice</span><small>× 20</small></li><li><span>Holy Wrath</span><small>× 12</small></li><li><span>Templar's Bulwark</span><small>× 8</small></li><li><span>Bastion of Tyranny</span><small>× 2</small></li><li><span>Lay on Hands</span><small>× 2</small></li><li><span>Stabilized</span><small>× 1</small></li><li><span>Will of the Forsaken</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Mark of Tyranny</span><small>2 of 19 pulls</small></li><li><span>Defender's Grip Stabilizer</span><small>1 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Tankz Tankz</b><small>Protection Warrior · item level 61</small></span>
+<span class="pill plan">tank</span><span class="stat"><b>224k</b><small>damage</small></span><span class="stat"><b>5446</b><small>healing</small></span><span class="stat"><b>14</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>73</b><small>Bandalar</small></span><span class="chip"><b>66</b><small>Old Gloomlurker</small></span><span class="chip"><b>51</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Greater Stoneshield Potion</span><small>× 6</small></li><li><span>Major Healthstone</span><small>× 2</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Bloodrage</span><small>× 18</small></li><li><span>Last Stand</span><small>× 13</small></li><li><span>Blood Fury</span><small>× 5</small></li><li><span>Shield Wall</span><small>× 4</small></li><li><span>Challenging Shout</span><small>× 2</small></li><li><span>Damage Sigmoid</span><small>× 1</small></li><li><span>Intimidating Shout</span><small>× 1</small></li><li><span>Shatter Curse</span><small>× 1</small></li><li><span>Recklessness</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Adaptive Combat Assistant</span><small>1 of 9 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>French Berty</b><small>Holy Paladin · item level 60</small></span>
+<span class="pill set">healer</span><span class="stat"><b>16k</b><small>damage</small></span><span class="stat"><b>214k</b><small>healing</small></span><span class="stat"><b>13</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>72</b><small>Bandalar</small></span><span class="chip"><b>96</b><small>Old Gloomlurker</small></span><span class="chip"><b>68</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 10</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Divine Favor</span><small>× 18</small></li><li><span>Serenity</span><small>× 12</small></li><li><span>Hammer of Justice</span><small>× 11</small></li><li><span>Holy Wrath</span><small>× 10</small></li><li><span>Divine Shield</span><small>× 4</small></li><li><span>Lay on Hands</span><small>× 3</small></li><li><span>Divine Intervention</span><small>× 2</small></li><li><span>Blessing of Protection</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Serenity Field</span><small>12 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Kaydon Longhorn</b><small>Restoration Druid · item level 57</small></span>
+<span class="pill set">healer</span><span class="stat"><b>64</b><small>damage</small></span><span class="stat"><b>533k</b><small>healing</small></span><span class="stat"><b>16</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>50</b><small>Bandalar</small></span><span class="chip"><b>30</b><small>Old Gloomlurker</small></span><span class="chip"><b>40</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 10</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Innervate</span><small>× 9</small></li><li><span>War Stomp</span><small>× 9</small></li><li><span>Burst of Knowledge</span><small>× 6</small></li><li><span>Barkskin</span><small>× 3</small></li><li><span>Rebirth</span><small>× 3</small></li><li><span>Nature's Swiftness</span><small>× 3</small></li><li><span>Dash</span><small>× 1</small></li><li><span>Tranquility</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Burst of Knowledge</span><small>5 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Klas Bak</b><small>Restoration Shaman · item level 62</small></span>
+<span class="pill set">healer</span><span class="stat"><b>2883</b><small>damage</small></span><span class="stat"><b>299k</b><small>healing</small></span><span class="stat"><b>14</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>50</b><small>Bandalar</small></span><span class="chip"><b>86</b><small>Old Gloomlurker</small></span><span class="chip"><b>65</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Superior Mana Potion</span><small>× 7</small></li><li><span>Noggenfogger Elixir</span><small>× 2</small></li><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 2</small></li><li><span>Major Healthstone</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Blood Fury</span><small>× 16</small></li><li><span>Nature's Swiftness</span><small>× 14</small></li><li><span>Serenity</span><small>× 5</small></li><li><span>Mana Tide Totem</span><small>× 4</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Serenity Field</span><small>5 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Lechy Dushu</b><small>Holy Priest · item level 60</small></span>
+<span class="pill set">healer</span><span class="stat"><b>1342</b><small>damage</small></span><span class="stat"><b>409k</b><small>healing</small></span><span class="stat"><b>12</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>68</b><small>Bandalar</small></span><span class="chip"><b>67</b><small>Old Gloomlurker</small></span><span class="chip"><b>51</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 7</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Berserking</span><small>× 20</small></li><li><span>Inner Focus</span><small>× 19</small></li><li><span>Prayer Beads Blessing</span><small>× 12</small></li><li><span>Cloud of Chained Essence</span><small>× 2</small></li><li><span>Ramstein's Lightning Bolts</span><small>× 1</small></li><li><span>Death by Peasant</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Barov Peasant Caller</span><small>1 of 1 pulls</small></li><li><span>Blessed Prayer Beads</span><small>12 of 18 pulls</small></li><li><span>Chained Essence of Eranikus</span><small>2 of 2 pulls</small></li><li><span>Ramstein's Lightning Bolts</span><small>1 of 1 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Niaari Nyxx</b><small>Restoration Druid · item level 62</small></span>
+<span class="pill set">healer</span><span class="stat"><b>0</b><small>damage</small></span><span class="stat"><b>469k</b><small>healing</small></span><span class="stat"><b>19</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>40</b><small>Bandalar</small></span><span class="chip"><b>30</b><small>Old Gloomlurker</small></span><span class="chip"><b>40</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><small>None</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Innervate</span><small>× 5</small></li><li><span>Rebirth</span><small>× 3</small></li><li><span>Skysight</span><small>× 2</small></li><li><span>Serenity</span><small>× 1</small></li><li><span>Walk on Air</span><small>× 1</small></li><li><span>Tranquility</span><small>× 1</small></li><li><span>Nature's Swiftness</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Serenity Field</span><small>1 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Aggro Holics</b><small>Marksmanship Hunter · item level 61</small></span>
+<span class="pill old">dps</span><span class="stat"><b>528k</b><small>damage</small></span><span class="stat"><b>0</b><small>healing</small></span><span class="stat"><b>15</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>97</b><small>Bandalar</small></span><span class="chip"><b>77</b><small>Old Gloomlurker</small></span><span class="chip"><b>87</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 7</small></li><li><span>Dark Rune</span><small>× 5</small></li><li><span>Major Frenzy Potion</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Blood Fury</span><small>× 25</small></li><li><span>Rapid Fire</span><small>× 21</small></li><li><span>Blackhand's Breadth</span><small>× 17</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Premo's Poise-Demanding Uniform</span><small class="never">never used</small></li><li><span>Blackhand's Breadth</span><small>16 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Aisan Milan</b><small>Arcane Mage · item level 62</small></span>
+<span class="pill old">dps</span><span class="stat"><b>216k</b><small>damage</small></span><span class="stat"><b>885</b><small>healing</small></span><span class="stat"><b>21</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>16</b><small>Bandalar</small></span><span class="chip"><b>6</b><small>Old Gloomlurker</small></span><span class="chip"><b>6</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Mana Ruby</span><small>× 13</small></li><li><span>Superior Mana Potion</span><small>× 5</small></li><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 2</small></li><li><span>Mana Citrine</span><small>× 2</small></li><li><span>Wizard Oil</span><small>× 1</small></li><li><span>Elixir of Fire Power</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Arcane Power</span><small>× 20</small></li><li><span>Eye of the Beast</span><small>× 19</small></li><li><span>Presence of Mind</span><small>× 17</small></li><li><span>Evocation</span><small>× 8</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Eye of the Beast</span><small>18 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Brightmir Grimshaw</b><small>Affliction Warlock · item level 59</small></span>
+<span class="pill old">dps</span><span class="stat"><b>464k</b><small>damage</small></span><span class="stat"><b>32k</b><small>healing</small></span><span class="stat"><b>15</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>70</b><small>Bandalar</small></span><span class="chip"><b>75</b><small>Old Gloomlurker</small></span><span class="chip"><b>35</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Healthstone</span><small>× 10</small></li><li><span>Runecloth Bandage</span><small>× 2</small></li><li><span>Swiftness Potion</span><small>× 2</small></li><li><span>Wizard Oil</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Blood Fury</span><small>× 29</small></li><li><span>Analyzing Weaknesses</span><small>× 21</small></li><li><span>Amplify Curse</span><small>× 9</small></li><li><span>Shatter Curse</span><small>× 4</small></li><li><span>Death Coil</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Abyss Shard</span><small class="never">never used</small></li><li><span>Weakness Analyzer</span><small>19 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Cozmoh Forever</b><small>Enhancement Shaman · item level 60</small></span>
+<span class="pill old">dps</span><span class="stat"><b>578k</b><small>damage</small></span><span class="stat"><b>1888</b><small>healing</small></span><span class="stat"><b>18</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>96</b><small>Bandalar</small></span><span class="chip"><b>86</b><small>Old Gloomlurker</small></span><span class="chip"><b>65</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 15</small></li><li><span>Goblin Sapper Charge</span><small>× 8</small></li><li><span>Dense Dynamite</span><small>× 6</small></li><li><span>Demonic Rune</span><small>× 3</small></li><li><span>Heavy Runecloth Bandage</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Rage of the Farseer</span><small>× 15</small></li><li><span>Blackhand's Breadth</span><small>× 9</small></li><li><span>War Stomp</span><small>× 7</small></li><li><span>Cloud of Chained Essence</span><small>× 3</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Chained Essence of Eranikus</span><small>3 of 7 pulls</small></li><li><span>Blackhand's Breadth</span><small>9 of 12 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Dev Arum</b><small>Enhancement Shaman · item level 57</small></span>
+<span class="pill old">dps</span><span class="stat"><b>447k</b><small>damage</small></span><span class="stat"><b>4467</b><small>healing</small></span><span class="stat"><b>16</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>65</b><small>Bandalar</small></span><span class="chip"><b>50</b><small>Old Gloomlurker</small></span><span class="chip"><b>32</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Demonic Rune</span><small>× 3</small></li><li><span>Major Healing Potion / The McWeaksauce Classic</span><small>× 2</small></li><li><span>Superior Mana Potion</span><small>× 1</small></li><li><span>Heavy Runecloth Bandage</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Blood Fury</span><small>× 20</small></li><li><span>Rage of the Farseer</span><small>× 19</small></li><li><span>Blackhand's Breadth</span><small>× 16</small></li><li><span>Shatter Curse</span><small>× 3</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Blackhand's Breadth</span><small>16 of 19 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Drzapnsnack Fp</b><small>Shadow Priest · item level 61</small></span>
+<span class="pill old">dps</span><span class="stat"><b>464k</b><small>damage</small></span><span class="stat"><b>140k</b><small>healing</small></span><span class="stat"><b>14</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>57</b><small>Bandalar</small></span><span class="chip"><b>86</b><small>Old Gloomlurker</small></span><span class="chip"><b>73</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 5</small></li><li><span>Superior Mana Potion</span><small>× 5</small></li><li><span>Demonic Rune</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Berserking</span><small>× 21</small></li><li><span>Analyzing Weaknesses</span><small>× 15</small></li><li><span>Eye of the Beast</span><small>× 3</small></li><li><span>Cloud of Chained Essence</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Chained Essence of Eranikus</span><small>1 of 3 pulls</small></li><li><span>Weakness Analyzer</span><small>13 of 16 pulls</small></li><li><span>Eye of the Beast</span><small>3 of 4 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Irob Oneball</b><small>Assassination Rogue · item level 61</small></span>
+<span class="pill old">dps</span><span class="stat"><b>489k</b><small>damage</small></span><span class="stat"><b>6670</b><small>healing</small></span><span class="stat"><b>14</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>76</b><small>Bandalar</small></span><span class="chip"><b>36</b><small>Old Gloomlurker</small></span><span class="chip"><b>45</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Dense Dynamite</span><small>× 9</small></li><li><span>Goblin Sapper Charge</span><small>× 7</small></li><li><span>Thistle Tea</span><small>× 5</small></li><li><span>Heavy Runecloth Bandage</span><small>× 4</small></li><li><span>Draught of Water Walking</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Berserking</span><small>× 14</small></li><li><span>Sprint</span><small>× 8</small></li><li><span>Behemoth Bone</span><small>× 5</small></li><li><span>Rapid Regeneration</span><small>× 5</small></li><li><span>Vanish</span><small>× 5</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Behemoth Bones</span><small>5 of 6 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Koko Nosebiter</b><small>Marksmanship Hunter · item level 60</small></span>
+<span class="pill old">dps</span><span class="stat"><b>347k</b><small>damage</small></span><span class="stat"><b>0</b><small>healing</small></span><span class="stat"><b>14</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>73</b><small>Bandalar</small></span><span class="chip"><b>58</b><small>Old Gloomlurker</small></span><span class="chip"><b>3</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 9</small></li><li><span>Dense Dynamite</span><small>× 5</small></li><li><span>Major Healing Potion / The McWeaksauce Classic</span><small>× 1</small></li><li><span>Limited Invulnerability Potion</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Berserking</span><small>× 18</small></li><li><span>Rapid Fire</span><small>× 18</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Goblin Jumper Cables</span><small class="never">never used</small></li><li><span>Blackhand's Breadth</span><small class="never">never used</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Leska Dk</b><small>Fury Warrior · item level 61</small></span>
+<span class="pill old">dps</span><span class="stat"><b>476k</b><small>damage</small></span><span class="stat"><b>5515</b><small>healing</small></span><span class="stat"><b>16</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>82</b><small>Bandalar</small></span><span class="chip"><b>66</b><small>Old Gloomlurker</small></span><span class="chip"><b>58</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Thorium Grenade</span><small>× 10</small></li><li><span>Major Healing Potion / The McWeaksauce Classic</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Bloodrage</span><small>× 43</small></li><li><span>Berserking</span><small>× 14</small></li><li><span>Death Wish</span><small>× 12</small></li><li><span>Blackhand's Breadth</span><small>× 7</small></li><li><span>Cloud of Chained Essence</span><small>× 2</small></li><li><span>Recklessness</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Premo's Poise-Demanding Uniform</span><small class="never">never used</small></li><li><span>Chained Essence of Eranikus</span><small>2 of 2 pulls</small></li><li><span>Blackhand's Breadth</span><small>5 of 16 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Strygor Terrorhowl</b><small>Fury Warrior · item level 61</small></span>
+<span class="pill old">dps</span><span class="stat"><b>453k</b><small>damage</small></span><span class="stat"><b>16k</b><small>healing</small></span><span class="stat"><b>17</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>84</b><small>Bandalar</small></span><span class="chip"><b>49</b><small>Old Gloomlurker</small></span><span class="chip"><b>39</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Healing Potion / The McWeaksauce Classic</span><small>× 9</small></li><li><span>Nature Protection Potion</span><small>× 2</small></li><li><span>Heavy Runecloth Bandage</span><small>× 1</small></li><li><span>Magic Resistance Potion</span><small>× 1</small></li><li><span>Dense Sharpening Stone</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Bloodrage</span><small>× 58</small></li><li><span>Blood Fury</span><small>× 13</small></li><li><span>Death Wish</span><small>× 12</small></li><li><span>Blackhand's Breadth</span><small>× 4</small></li><li><span>Shatter Curse</span><small>× 2</small></li><li><span>Recklessness</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Blackhand's Breadth</span><small>4 of 16 pulls</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Te Za</b><small>Assassination Rogue · item level 60</small></span>
+<span class="pill old">dps</span><span class="stat"><b>455k</b><small>damage</small></span><span class="stat"><b>12k</b><small>healing</small></span><span class="stat"><b>12</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>59</b><small>Bandalar</small></span><span class="chip"><b>22</b><small>Old Gloomlurker</small></span><span class="chip"><b>35</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Major Healing Potion / The McWeaksauce Classic</span><small>× 3</small></li><li><span>Thistle Tea</span><small>× 2</small></li><li><span>Heavy Runecloth Bandage</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Cold Blood</span><small>× 19</small></li><li><span>Sprint</span><small>× 8</small></li><li><span>Vanish</span><small>× 8</small></li><li><span>Evasion</span><small>× 5</small></li><li><span>Will of the Forsaken</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Premo's Poise-Demanding Uniform</span><small class="never">never used</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Vleesklak Deadinside</b><small>Arcane Mage · item level 62</small></span>
+<span class="pill old">dps</span><span class="stat"><b>351k</b><small>damage</small></span><span class="stat"><b>2865</b><small>healing</small></span><span class="stat"><b>16</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>70</b><small>Bandalar</small></span><span class="chip"><b>73</b><small>Old Gloomlurker</small></span><span class="chip"><b>3</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Mana Ruby</span><small>× 12</small></li><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 7</small></li><li><span>Dark Rune</span><small>× 4</small></li><li><span>Mana Citrine</span><small>× 2</small></li><li><span>Major Healing Potion / The McWeaksauce Classic</span><small>× 2</small></li><li><span>Heavy Silk Bandage</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Arcane Power</span><small>× 18</small></li><li><span>Presence of Mind</span><small>× 17</small></li><li><span>Evocation</span><small>× 8</small></li><li><span>Will of the Forsaken</span><small>× 1</small></li><li><span>Cannibalize</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Premo's Poise-Demanding Uniform</span><small class="never">never used</small></li><li><span>Eye of the Beast</span><small class="never">never used</small></li></ul></div></div>
+</div></details>
+<details class="raider"><summary><span class="chev" aria-hidden="true"></span><span class="who grow"><b>Weef Alfa</b><small>Feral Druid · item level 59</small></span>
+<span class="pill old">dps</span><span class="stat"><b>421k</b><small>damage</small></span><span class="stat"><b>2700</b><small>healing</small></span><span class="stat"><b>14</b><small>deaths</small></span></summary>
+<div class="detail">
+<div><h4>Parse per kill</h4><div class="chips"><span class="chip"><b>78</b><small>Bandalar</small></span><span class="chip"><b>52</b><small>Old Gloomlurker</small></span><span class="chip"><b>55</b><small>Gharalis the Abyssal</small></span></div></div>
+<div class="cols"><div><h4>Consumables used</h4><ul><li><span>Thistle Tea</span><small>× 8</small></li><li><span>Stratholme Holy Water / Anthion's Holy Water</span><small>× 8</small></li><li><span>Greater Mana Potion</span><small>× 3</small></li><li><span>Major Mana Potion / Diet McWeaksauce</span><small>× 2</small></li><li><span>Major Healthstone</span><small>× 1</small></li><li><span>Elixir of the Mongoose</span><small>× 1</small></li><li><span>Winterfall Firewater / Distilled Firewater</span><small>× 1</small></li></ul></div>
+<div><h4>Cooldowns pressed</h4><ul><li><span>Blackhand's Breadth</span><small>× 15</small></li><li><span>Innervate</span><small>× 6</small></li><li><span>Barkskin</span><small>× 6</small></li><li><span>War Stomp</span><small>× 5</small></li><li><span>Rebirth</span><small>× 3</small></li><li><span>Dash</span><small>× 3</small></li><li><span>Tranquility</span><small>× 1</small></li></ul></div>
+<div><h4>Items with a use effect</h4><ul><li><span>Blackhand's Breadth</span><small>15 of 19 pulls</small></li></ul></div></div>
+</div></details></div></section>
+<footer><img src="../../brand/img/bonobo-icon.jpg" alt="Bonobo guild icon">Facts from the public Warcraft Logs report, no grades. Questions go to your class lead or an officer on Discord.</footer>
+</div></main>
+</html>
