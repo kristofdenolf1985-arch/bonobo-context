@@ -25,12 +25,14 @@ word for word. Everything here is **rule** unless marked otherwise.
 10. **Officer escalation.** Sort minor issues privately first, then bring
     them to an officer. Steps: discussion, warning, further action, removal.
 
-## Before raids open
+## Being raid-ready
 
-Raids open the week after 1 Dec 2026.
+Raids opened on 9 Dec 2026. The guild asked this of members before then, and
+it still holds for anyone who wants a raid spot.
 
 - Pick one main early, and be willing to play what the roster needs.
-- Tell the officers your main's class and role by [date].
+- Tell the officers your main's class and role; signing up for raids on OXM
+  does this.
 - Be raid-ready: max level, pre-raid gear, attunements and resistance gear as
   the content needs.
 - Pick a profession that supplies the raid; officers coordinate the spread.
