@@ -30,13 +30,20 @@ const STATUS = { open: pill('open', 'Open'), decided: pill('set', 'Set'), supers
 const decisions = list('decisions', (n) => n.endsWith('.md')).map((n) => ({ file: `decisions/${n}`, ...frontMatter(path.join(root, 'decisions', n)) }))
   .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (a.title || '').localeCompare(b.title || ''));
 const raids = list('raids', (n) => n.endsWith('.md')).reverse().map((n) => ({ file: `raids/${n}`, ...frontMatter(path.join(root, 'raids', n)) }));
+// A night's page comes with a summary.json (raid, date, killed, bosses, pulls, wipes, deaths) from the raid report tool.
+const readSummary = (n) => { try { return JSON.parse(fs.readFileSync(path.join(root, 'reports', n, 'summary.json'), 'utf8')); } catch { return {}; } };
 const reports = list('reports', (n) => fs.existsSync(path.join(root, 'reports', n, 'index.html'))).reverse()
-  .map((n) => ({ href: `reports/${n}/`, name: title(fs.readFileSync(path.join(root, 'reports', n, 'index.html'), 'utf8'), n), note: n.slice(0, 10) }));
+  .map((n) => ({ href: `reports/${n}/`, name: title(fs.readFileSync(path.join(root, 'reports', n, 'index.html'), 'utf8'), n), date: n.slice(0, 10), ...readSummary(n) }));
+const night = (r) => {
+  const stat = (v, l) => (v == null ? '' : `<span class="stat"><b>${esc(v)}</b><small>${l}</small></span>`);
+  const progress = r.killed == null ? '' : `<span class="warbanner">${esc(r.bosses ? `${r.killed} / ${r.bosses}` : `${r.killed} killed`)}</span>`;
+  return `<li class="night"><a href="${esc(r.href)}"><span class="name">${esc(r.raid || r.name)}</span><span class="note">${esc(day(r.date))}</span></a>${progress}${stat(r.pulls, 'boss pulls')}${stat(r.wipes, 'wipes')}${stat(r.deaths, 'deaths')}</li>`;
+};
 const pages = list('pages', (n) => n.endsWith('.html')).map((n) => ({ href: `pages/${n}`, name: title(fs.readFileSync(path.join(root, 'pages', n), 'utf8'), n) }));
 
 const sections = [
   { id: 'reports', eyebrow: 'After each raid night', title: 'Raid reports', intro: 'One page per raid night with the facts from the log, and the written summaries.',
-    items: [...reports.map((r) => item(r.href, r.name, day(r.note))), ...raids.map((r) => item(blob(r.file), `${r.raid}: written summary`, `${day(r.date)} · ${r.kills} kills, ${r.wipes} wipes`))],
+    items: [...reports.map(night), ...raids.map((r) => item(blob(r.file), `${r.raid}: written summary`, `${day(r.date)} · ${r.kills} kills, ${r.wipes} wipes`))],
     empty: 'No raid night has been written up yet.' },
   { id: 'pages', eyebrow: 'For members and applicants', title: 'Pages', intro: '', items: pages.map((p) => item(p.href, p.name.replace(/^Bonobo\s+/, ''))), empty: '' },
   { id: 'handbook', eyebrow: 'How the guild works', title: 'Handbook', intro: '', items: [
@@ -95,6 +102,12 @@ ul.links a:hover .name { text-decoration: underline; }
 .note { color: var(--ash); font-size: 0.92rem; line-height: 1.35; }
 .pill { font-family: var(--f-head); font-weight: 600; text-transform: uppercase; font-size: 0.74rem; letter-spacing: 0.08em; padding: 2px 9px; white-space: nowrap; border: 1px solid currentColor; }
 .pill.set { color: var(--orc); } .pill.open { color: var(--dusk); } .pill.old { color: var(--ash); }
+ul.links li.night { grid-column: 1 / -1; flex-wrap: wrap; gap: 6px 22px; padding-right: 18px; }
+li.night .name { font-size: 1.35rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.warbanner { font-family: var(--f-head); font-weight: 600; letter-spacing: 0.1em; color: var(--bone); background: var(--blood); padding: 6px 14px 16px; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%); align-self: flex-start; }
+.stat { display: flex; flex-direction: column; align-items: flex-end; min-width: 76px; line-height: 1.25; padding-block: 8px; }
+.stat b { font-family: var(--f-head); font-weight: 600; font-size: 1.25rem; }
+.stat small { color: var(--ash); font-size: 0.82rem; }
 footer { display: flex; align-items: center; gap: 14px; font-size: 0.95rem; color: var(--ash); border-top: 1px solid var(--rivet); padding-top: 20px; }
 footer img { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--ochre); flex: none; }
 a { color: var(--nameplate); }
