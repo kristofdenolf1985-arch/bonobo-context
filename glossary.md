@@ -4,7 +4,7 @@
 |---|---|
 | Guest | Someone on the Discord who isn't a guild member |
 | Social | Guild member. Every active player is Social until 60 |
-| Raider | A member with a raid spot. Raider ranks come after 60 |
+| Raider | A member with a raid spot. Earned on performance, reliability, punctuality and attendance, not automatic |
 | Trial | A new raider on probation: 3 weeks or 6 raids, see `expectations.md` |
 | Alt raid | A second raid group, for alts and for players working on their performance |
 | Class lead | A member who sets the rotation, gear and consumable baseline for their class |
