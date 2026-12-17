@@ -68,6 +68,10 @@ See `decisions/2026-11-08-class-leads-and-logs.md`.
 
 ## Ranks
 
+- Over the first four weeks of raiding, Raider status is given out on
+  performance, reliability, punctuality and attendance. It is earned, not
+  automatic. See `decisions/2026-12-02-raider-status.md`.
+
 **Direction** (Shoei, 8 Nov 2026):
 
 - Until people reach 60, every active player is Social.
