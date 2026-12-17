@@ -52,8 +52,10 @@ See `decisions/2026-11-08-raid-readiness.md`.
   pull at 20:00 sharp. See `decisions/2026-12-02-raid-days.md`.
 - Loot: MS/OS to begin with, and tanks get gear first early on. See
   `decisions/2026-12-02-loot-system.md`.
-
-Consumable standards are **open**: see `decisions/`.
+- Consumables: bring the consumables and class flasks you can afford and
+  enchant what you can. Effort is the bar for now; requirements get stricter
+  over the months. Class leads set what each role needs. See
+  `decisions/2026-12-02-consumable-standards.md`.
 
 ## Getting better
 
