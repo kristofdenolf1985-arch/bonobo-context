@@ -9,6 +9,7 @@
 | Alt raid | A second raid group, for alts and for players working on their performance |
 | Class lead | A member who sets the rotation, gear and consumable baseline for their class |
 | Raid-ready | Max level, pre-raid gear, attunements and resistance gear as the content needs, consumables in the bags |
+| MS/OS | Main spec / off spec: the loot system. A main spec roll beats an off spec roll |
 | Consumables | Flasks, elixirs, food, potions, oils and other items used up in a raid |
 | OXM | forever.oxm.gg, the guild manager used for applications and raid sign-ups |
 | Warcraft Logs | Combat log site where raids are uploaded and reviewed |

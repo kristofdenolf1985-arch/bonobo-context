@@ -50,8 +50,10 @@ See `decisions/2026-11-08-raid-readiness.md`.
   40. See `decisions/2026-12-14-raid-count.md`.
 - Raid nights: Wednesday and Sunday, 20:00 to 23:00 server time (CET). Tanks
   pull at 20:00 sharp. See `decisions/2026-12-02-raid-days.md`.
+- Loot: MS/OS to begin with, and tanks get gear first early on. See
+  `decisions/2026-12-02-loot-system.md`.
 
-Loot and consumable standards are **open**: see `decisions/`.
+Consumable standards are **open**: see `decisions/`.
 
 ## Getting better
 
