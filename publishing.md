@@ -6,7 +6,9 @@ posts, embeds, slides.
 - Name players by character name. Applications and applicants stay with the
   officers and out of this repo.
 - Summarise what people said. Quote someone only with their OK.
-- Report performance at group level. Individual numbers live on Warcraft Logs.
+- Per-player performance numbers come only from a public Warcraft Logs
+  report and are shown as the log has them, with no grades, scores or
+  rankings of our own. Written raid reports in `raids/` stay at group level.
 - Leave out IDs (Discord, OXM, Battle.net), tokens, cookies, file paths and
   local system details.
 - What leadership discusses privately enters only as a decision or

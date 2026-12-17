@@ -63,7 +63,8 @@ message names the file and field: fix it and push again. Run it locally with
 - Copy `templates/raid-report.md` to `raids/YYYY-MM-DD-<raid>.md`
   (`2026-12-03-molten-core.md`).
 - Report at group level: bosses, composition counts, what went well, what to
-  fix. The raid leader is the only player named.
+  fix. The raid leader is the only player named. Per-player numbers belong on
+  the raid's page made from the Warcraft Logs report, not here.
 - PR title: `raid: <raid> <date>`
 
 ### Handbook page
