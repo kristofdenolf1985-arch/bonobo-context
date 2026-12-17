@@ -35,7 +35,10 @@ Holy Paladin is not on the list.
 - One Resto Shaman signs up, so Shaman totems and healing are the biggest gap.
 - In the current game state, more than one Holy Paladin per raid hurts the
   healing team, and the guild already has one dedicated Holy Paladin.
-- Melee DPS, Rogues most of all, is well covered.
+- Melee DPS, Rogues most of all, is well covered. Tanks are covered too.
+- Shoei said the same while building the lineups on 14 Dec: the guild needs
+  Shamans and healers, tanks are fine, and seven Rogues is too many even for
+  two groups.
 
 ## What changes
 
