@@ -32,7 +32,9 @@ const decisions = list('decisions', (n) => n.endsWith('.md')).map((n) => ({ file
 const raids = list('raids', (n) => n.endsWith('.md')).reverse().map((n) => ({ file: `raids/${n}`, ...frontMatter(path.join(root, 'raids', n)) }));
 // A night's page comes with a summary.json (raid, date, killed, bosses, pulls, wipes, deaths) from the raid report tool.
 const readSummary = (n) => { try { return JSON.parse(fs.readFileSync(path.join(root, 'reports', n, 'summary.json'), 'utf8')); } catch { return {}; } };
-const reports = list('reports', (n) => fs.existsSync(path.join(root, 'reports', n, 'index.html'))).reverse()
+// reports/raiders/ is the raiders compared across the nights: a link of its own, no row among the nights.
+const hasRaiders = fs.existsSync(path.join(root, 'reports', 'raiders', 'index.html'));
+const reports = list('reports', (n) => n !== 'raiders' && fs.existsSync(path.join(root, 'reports', n, 'index.html'))).reverse()
   .map((n) => ({ href: `reports/${n}/`, name: title(fs.readFileSync(path.join(root, 'reports', n, 'index.html'), 'utf8'), n), date: n.slice(0, 10), ...readSummary(n) }));
 const night = (r) => {
   const stat = (v, l) => (v == null ? '' : `<span class="stat"><b>${esc(v)}</b><small>${l}</small></span>`);
@@ -43,7 +45,7 @@ const pages = list('pages', (n) => n.endsWith('.html')).map((n) => ({ href: `pag
 
 const sections = [
   { id: 'reports', eyebrow: 'After each raid night', title: 'Raid reports', intro: 'One page per raid night with the facts from the log, and the written summaries.',
-    items: [...reports.map(night), ...raids.map((r) => item(blob(r.file), `${r.raid}: written summary`, `${day(r.date)} · ${r.kills} kills, ${r.wipes} wipes`))],
+    items: [...(hasRaiders ? [item('reports/raiders/', 'Raiders compared', 'Attendance, preparation and performance per character across the raid nights')] : []), ...reports.map(night), ...raids.map((r) => item(blob(r.file), `${r.raid}: written summary`, `${day(r.date)} · ${r.kills} kills, ${r.wipes} wipes`))],
     empty: 'No raid night has been written up yet.' },
   { id: 'pages', eyebrow: 'For members and applicants', title: 'Pages', intro: '', items: pages.map((p) => item(p.href, p.name.replace(/^Bonobo\s+/, ''))), empty: '' },
   { id: 'handbook', eyebrow: 'How the guild works', title: 'Handbook', intro: '', items: [

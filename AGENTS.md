@@ -13,7 +13,7 @@ propose a change to it.
 | `glossary.md` | Guild terms |
 | `decisions/` | Every decision, open or settled, with its source |
 | `raids/` | One written report per raid night |
-| `reports/` | One generated page per raid night, made from the Warcraft Logs report. Don't edit by hand |
+| `reports/` | One generated page per raid night, made from the Warcraft Logs report, and `reports/raiders/`: the raiders compared across those nights. Don't edit by hand |
 | `brand/theme.md` | The look for anything made for the guild; `pages/recruitment.html` is the reference |
 | `publishing.md` | What may appear here and in anything made from it. Read it before writing |
 
@@ -33,7 +33,8 @@ use it and say the page is stale.
 
 Every change is a pull request holding one entry. Officers review and merge.
 The one exception is `reports/`: the raid report tool pushes each night's
-generated page straight to `main`.
+generated page, and the raiders pages made from those nights, straight to
+`main`.
 
 1. **Pick the recipe** below. Done when you know the template, filename and PR title.
 2. **Write the entry.** Done when every front matter field is filled (or left
