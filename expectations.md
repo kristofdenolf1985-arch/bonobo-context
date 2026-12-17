@@ -44,9 +44,14 @@ See `decisions/2026-11-08-raid-readiness.md`.
   be arranged.
 - Prepared: see rule 4.
 - Know the encounter before the pull.
+- Each week: two 20-man raids and one 40-man raid until new content comes out.
+  10-man groups are run by member organisers in their own channels with
+  Raid-Helper, plus ad hoc guild runs. OXM sign-ups are for the 20s and the
+  40. See `decisions/2026-12-14-raid-count.md`.
+- Raid nights: Wednesday and Sunday, 20:00 to 23:00 server time (CET). Tanks
+  pull at 20:00 sharp. See `decisions/2026-12-02-raid-days.md`.
 
-Raid days, number of raids, loot and consumable standards are **open**: see
-`decisions/`.
+Loot and consumable standards are **open**: see `decisions/`.
 
 ## Getting better
 
