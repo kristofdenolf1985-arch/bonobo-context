@@ -11,6 +11,7 @@ propose a change to it.
 | `guild.md` | Who we are, who decides what, timeline, history, leadership direction |
 | `expectations.md` | What the guild expects of members and raiders, ranks |
 | `glossary.md` | Guild terms |
+| `welcome.md` | The message officers send a new member: first actions, raid basics, who to ask, links |
 | `decisions/` | Every decision, open or settled, with its source |
 | `raids/` | One written report per raid night |
 | `reports/` | One generated page per raid night, made from the Warcraft Logs report, and `reports/raiders/`: the raiders compared across those nights. Don't edit by hand |
@@ -73,9 +74,11 @@ message names the file and field: fix it and push again. Run it locally with
 
 ### Handbook page
 
-`guild.md`, `expectations.md`, `glossary.md`, `brand/`, `pages/`.
+`guild.md`, `expectations.md`, `glossary.md`, `welcome.md`, `brand/`, `pages/`.
 
 - Edit in place and keep each statement's status.
+- `welcome.md` repeats rules from `expectations.md` and `guild.md`. A pull
+  request that changes one of those rules updates the message too.
 - A new or changed **rule** comes with its decision file, as a decision PR.
 - PR title: `guide: <what changed>`
 
