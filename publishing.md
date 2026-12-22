@@ -11,7 +11,9 @@ posts, embeds, slides.
   rankings of our own. The one mark of our own is the signal on the raiders
   pages: the same thing in at least 2 of the last 3 raids a character
   attended (`decisions/2026-12-17-raiders-compared.md`). Written raid reports
-  in `raids/` stay at group level.
+  in `raids/` stay at group level. An applicant's vetting summary, read only
+  by officers, may label consumables ("solid") and enchants ("mostly enchanted")
+  (`decisions/2026-12-22-recruit-vetting-labels.md`).
 - Leave out IDs (Discord, OXM, Battle.net), tokens, cookies, file paths and
   local system details.
 - What leadership discusses privately enters only as a decision or
