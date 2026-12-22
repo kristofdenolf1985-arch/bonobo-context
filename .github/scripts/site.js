@@ -52,6 +52,7 @@ const sections = [
     item(blob('guild.md'), 'The guild', 'Who we are, who decides what, timeline and history'),
     item(blob('expectations.md'), 'Expectations', 'What we ask of members and raiders, and the ranks'),
     item(blob('glossary.md'), 'Glossary', 'Guild terms'),
+    item(blob('welcome.md'), 'Welcome message', 'What we send new members: first steps, raid basics, who to ask'),
     item(blob('publishing.md'), 'Publishing rules', 'What may appear here and in anything made from it'),
     item(blob('brand/theme.md'), 'Theme', 'The look for anything made for the guild'),
     item(blob('README.md'), 'Propose a change', 'How to add a decision, a raid report or a fix'),
