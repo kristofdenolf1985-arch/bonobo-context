@@ -1,9 +1,9 @@
 # Welcome message
 
 The message an officer sends a new member as a Discord DM once they're
-accepted. Copy everything inside the box. It fits
-in one Discord message (under 2,000 characters), and the `<>` around each link
-stops Discord from adding a preview.
+accepted. Copy everything inside the box. It fits in one Discord message
+(under 2,000 characters). The `<>` around the OXM link stops Discord from
+adding a preview.
 
 Everything in it is **rule**, taken from `expectations.md` and `guild.md`.
 When one of those changes, change the message in the same pull request.
@@ -24,7 +24,7 @@ You're in as **Social** (in-game rank Social Rejects). Raider is earned on perfo
 - Each week: two 20-man raids and one 40-man raid.
 - 90% attendance. Can't make it? Say so early so we can fill your spot.
 - Come prepared: gear, consumables and flasks you can afford, enchants, add-ons, a working mic.
-- Loot is MS/OS. Early on, tanks get gear first.
+- Loot is MS/OS.
 
 **Who to ask**
 - Leadership: Shoei, aodi
@@ -32,10 +32,6 @@ You're in as **Social** (in-game rank Social Rejects). Raider is earned on perfo
 - Raid organisation: Bruun
 - 10-man organisers: Hotgirl Xoxo, Jaw Skater, Kaydon Longhorn
 - Minor issue with someone? Sort it privately first, then bring it to an officer.
-
-**Links**
-- Guild site, with raid reports, the handbook and every decision: <https://kristofdenolf1985-arch.github.io/bonobo-context/>
-- What we expect, in full: <https://github.com/kristofdenolf1985-arch/bonobo-context/blob/main/expectations.md>
 ```
 
 ## Where each part comes from
