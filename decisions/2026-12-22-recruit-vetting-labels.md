@@ -20,6 +20,9 @@ May the vetting summary of an applicant carry a label of our own, such as
 - It may label consumables: "solid" when the applicant had a flask and food
   on at least 80% of boss pulls in their last 3 raids on Warcraft Logs. Below
   that, it gives the numbers without a label.
+- It may label enchants: "fully enchanted" when every enchantable slot has
+  one in their latest raid log, "mostly enchanted" at 75% or more. Below that,
+  it gives the count.
 - Progress and parses are shown as Warcraft Logs has them: bosses killed per
   raid and the average parse per raid. Tanks get progress only.
 - Nothing from a vetting summary goes on a public page or in a public channel.
@@ -33,5 +36,5 @@ summary never reaches one.
 
 ## What changes
 
-`publishing.md` allows the consumables label in officer-only vetting summaries.
+`publishing.md` allows the consumables and enchants labels in officer-only vetting summaries.
 The `/review-recruit` skill in the forever repo writes these summaries.
