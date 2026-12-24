@@ -79,6 +79,16 @@ footer img{width:44px;height:44px;border-radius:50%;border:2px solid var(--ochre
 a{color:var(--nameplate)}
 @media (max-width:640px){.detail{padding-left:20px}}
 
+.score{display:inline-block;min-width:2.6em;padding:.15em .5em;border-radius:3px;text-align:center;font-family:var(--f-head);font-weight:600;letter-spacing:.03em}
+.score.strong{background:#2f4a1c;color:#c9ee9a}.score.on-track{background:#3a3426;color:var(--bone)}.score.attention{background:#5a3413;color:#ffc48f}.score.short{background:#5c1519;color:#ffb3b3}
+.score.none{background:transparent;color:var(--ash);border:1px dashed var(--rivet);font-weight:400}
+.score.big{font-size:2.2rem;min-width:3em;margin-bottom:8px}
+.legend .score{margin:0 .2em 0 .6em}.legend .score:first-child{margin-left:0}
+.scorecards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:14px 0}
+.scorecard{background:var(--iron);border:1px solid var(--rivet);border-top:3px solid var(--ochre);padding:14px 16px}
+.scorecard h3{margin:0 0 6px}.scorecard table{font-size:.85rem}.scorecard td,.scorecard th{padding:4px 6px}
+.how{max-width:72ch}.how p{margin:.5em 0}
+.dot.available{border-color:var(--orc)}.dot.excused{border-style:dashed}.dot.absent{background:var(--blood);border-color:var(--blood)}
 .pill.role{color:var(--ash)}.pill.role.tank{color:var(--ochre)}.pill.role.healer{color:var(--orc)}
 .who a{text-decoration:none;color:var(--bone)}.who a:hover{color:var(--nameplate);text-decoration:underline}
 .tile small{margin-top:2px}.tile b small{font-family:var(--f-body);font-weight:400;font-size:1rem}
@@ -110,38 +120,65 @@ tbody tr:hover>*{background:#261f20}
   </div></div></div>
 </header>
 <main class="gutter"><div class="wrap">
+<section id="scores"><div class="eyebrow">Out of 100</div><h2>Scores</h2><p class="legend muted"><span class="score strong">85+</span> strong <span class="score on-track">70 to 84</span> on track <span class="score attention">50 to 69</span> needs attention <span class="score short">under 50</span> falling short <span class="score none">n/a</span> not enough raids yet</p>
+<div class="scorecards"><div class="scorecard"><h3>Attendance</h3><span class="score on-track big" title="On track">80</span><div class="scroll"><table class=""><thead><tr><th scope="col">Nights</th><th scope="col" class="n"></th></tr></thead><tbody>
+<tr><th scope="row">Raided</th><td class="n">3</td></tr>
+<tr><th scope="row">Signed up, not picked</th><td class="n">1</td></tr>
+<tr><th scope="row">Excused before the raid day</th><td class="n">0</td></tr>
+<tr><th scope="row">No answer or late cancel</th><td class="n">1</td></tr>
+<tr><th scope="row">On time</th><td class="n">3 of 3</td></tr>
+<tr><th scope="row">Stayed to the end</th><td class="n">3 of 3</td></tr>
+</tbody></table></div></div><div class="scorecard"><h3>Preparation</h3><span class="score short big" title="Falling short">26</span><div class="scroll"><table class=""><thead><tr><th scope="col">Part</th><th scope="col" class="n">Weight</th><th scope="col">Yours</th><th scope="col" class="n">Score</th></tr></thead><tbody>
+<tr><th scope="row">Flask</th><td class="n">35</td><td>0 of 3 boss pulls on farm nights</td><td class="n"><small class="muted">needs 10 boss pulls on farm nights</small></td></tr>
+<tr><th scope="row">Food</th><td class="n">25</td><td>9 of 22 boss pulls</td><td class="n"><span class="score short" title="Falling short">41</span></td></tr>
+<tr><th scope="row">Weapon buff</th><td class="n">20</td><td>0 of 22 boss pulls</td><td class="n"><span class="score short" title="Falling short">0</span></td></tr>
+<tr><th scope="row">Enchants</th><td class="n">20</td><td>3 of 9 slots on the last night</td><td class="n"><span class="score short" title="Falling short">33</span></td></tr>
+</tbody></table></div></div><div class="scorecard"><h3>Performance</h3><span class="score none big" title="needs a parse and one death measure">n/a</span><p class="muted"><small>No score yet: needs a parse and one death measure.</small></p><div class="scroll"><table class=""><thead><tr><th scope="col">Part</th><th scope="col" class="n">Weight</th><th scope="col">Yours</th><th scope="col">Damage median</th><th scope="col" class="n">Score</th></tr></thead><tbody>
+<tr><th scope="row">Deaths on farm bosses</th><td class="n">35</td><td>3 in 4 farm pulls</td><td>22%</td><td class="n"><small class="muted">needs 10 farm pulls</small></td></tr>
+<tr><th scope="row">Early deaths on wipes</th><td class="n">25</td><td>1 in 1 wipes on farm nights</td><td>22%</td><td class="n"><small class="muted">needs 5 wipes on farm nights</small></td></tr>
+<tr><th scope="row">Median parse</th><td class="n">40</td><td>14 over 4 kills</td><td>53</td><td class="n"><span class="score short" title="Falling short">18</span></td></tr>
+</tbody></table></div></div></div>
+<h3>The nights behind the scores</h3>
+<div class="scroll"><table class="wide"><thead><tr><th scope="col">Night</th><th scope="col">Kind</th><th scope="col">Attendance</th><th scope="col">Flask</th><th scope="col">Food</th><th scope="col">Weapon buff</th><th scope="col">Farm deaths</th><th scope="col">Early deaths</th><th scope="col">Parses</th></tr></thead><tbody>
+<tr><th scope="row">Thu 10 Dec</th><td><span class="pill">Progress</span></td><td>Signed up, not picked</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Sun 13 Dec</th><td><span class="pill">Farm</span></td><td>Raided</td><td>0 of 2</td><td>2 of 2</td><td>0 of 2</td><td>0 in 0</td><td>1 in 1</td><td>35</td></tr>
+<tr><th scope="row">Wed 16 Dec</th><td><span class="pill">Progress</span></td><td>Raided</td><td><span class="muted">9 of 19 <small>not counted</small></span></td><td>6 of 19</td><td>0 of 19</td><td>2 in 3</td><td><span class="muted">2 in 17 <small>not counted</small></span></td><td>8, 18</td></tr>
+<tr><th scope="row">Sun 20 Dec</th><td><span class="pill">Progress</span></td><td>Raided</td><td><span class="muted">0 of 1 <small>not counted</small></span></td><td>1 of 1</td><td>0 of 1</td><td>1 in 1</td><td><span class="muted">0 in 0 <small>not counted</small></span></td><td>9</td></tr>
+<tr><th scope="row">Wed 23 Dec</th><td><span class="pill">Farm</span></td><td>No answer or late cancel</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<div class="how"><h3>How the scores work</h3><p><b>Attendance.</b> Every raid night you raided or signed up for counts in your favour, also when you were not picked. A night you excused yourself for before the raid day is left out. A night with no answer, or an absence entered on the raid day, counts against you. Nights before your first sign-up are left out. Being on time and staying to the end is 30% of the score.</p><p><b>Preparation.</b> Flask 35, food 25, weapon buff 20, enchants 20. Each is the share of boss pulls you had it on, or of gear slots enchanted. On progress nights no flask is expected, so flasks count on farm nights only. The score needs 10 boss pulls, the flask part 10 on farm nights.</p><p><b>Performance.</b> Deaths on farm bosses 35, early deaths on wipes 25, median Warcraft Logs parse 40. Each part is compared with the median of your own role in the guild: the median scores 70, no deaths or a parse of 100 scores 100. Early deaths count on farm nights only. Tanks have no parse part, because their parse measures damage. A part needs 10 farm pulls, 5 wipes or 3 ranked kills before it counts.</p><p><b>Progress and farm nights.</b> A raid is progress until the night the guild first clears it in full. 10-man raids are not counted anywhere.</p></div></section>
 <section id="attendance"><div class="eyebrow">Theme one</div><h2>Attendance</h2>
 <div class="tiles">
 <div class="tile"><b>3 of 5</b><span>Raids attended</span><small>The 90% target shows once 10 raids are played</small></div>
 <div class="tile"><b>3 of 3</b><span>There on the first pull</span></div>
 <div class="tile"><b>3 of 3</b><span>There on the last pull</span></div>
-<div class="tile"><b>30</b><span>Boss pulls</span></div>
-</div><p class="muted">Not in the raid on Thu 10 Dec, Wed 23 Dec. Sign-ups are not counted yet.</p></section>
+<div class="tile"><b>22</b><span>Boss pulls</span></div>
+</div><p class="muted">Thu 10 Dec: signed up, not picked. Wed 23 Dec: no answer or late cancel.</p></section>
 <section id="preparation"><div class="eyebrow">Theme two</div><h2>Preparation</h2>
 <div class="tiles">
-<div class="tile"><b>30%</b><span>Pulls with a flask</span><small>Better prepared in the latest raid</small></div>
-<div class="tile"><b>50%</b><span>Pulls with food</span></div>
+<div class="tile"><b>41%</b><span>Pulls with a flask</span><small>Steady</small></div>
+<div class="tile"><b>41%</b><span>Pulls with food</span></div>
 <div class="tile"><b>0%</b><span>Pulls with a weapon buff</span></div>
 <div class="tile"><b>3/9</b><span>Enchanted slots</span><small>On the latest gear, of the slots most of the raid enchants</small></div>
-<div class="tile"><b>8</b><span>Potions, healthstones, runes</span></div>
+<div class="tile"><b>3</b><span>Potions, healthstones, runes</span></div>
 </div></section>
 <section id="performance"><div class="eyebrow">Theme three, mechanics first</div><h2>Performance</h2>
 <div class="tiles">
-<div class="tile"><b>3</b><span>Farm deaths</span><small>In 5 farm pulls</small></div>
-<div class="tile"><b>6 <small>in 23 wipes</small></b><span>Early deaths</span><small>Among the first quarter of the raid to die. Role median 24% of wipes</small></div>
-<div class="tile"><b>3</b><span>Times first to die</span></div>
+<div class="tile"><b>3</b><span>Farm deaths</span><small>In 4 farm pulls</small></div>
+<div class="tile"><b>3 <small>in 18 wipes</small></b><span>Early deaths</span><small>Among the first quarter of the raid to die. Role median 23% of wipes</small></div>
+<div class="tile"><b>0</b><span>Times first to die</span></div>
 <div class="tile"><b>0</b><span>Interrupts and dispels</span></div>
-<div class="tile"><b>9</b><span>Median parse</span><small>Over 7 ranked kills</small></div>
+<div class="tile"><b>14</b><span>Median parse</span><small>Over 4 ranked kills</small></div>
 </div></section>
 <section id="signals"><div class="eyebrow">What repeats</div><h2>Signals</h2><p class="muted">A signal shows when the same thing happens in at least 2 of the last 3 raids a raider attended: a farm death, a flask or food on under half the boss pulls, or being first to die. One bad night raises none. Progression deaths never raise one.</p>
 <ul class="signals"><li>Died on farm in 2 of the last 3 raids</li><li>No flask on most pulls in 3 of the last 3 raids</li></ul></section>
 <section id="history"><div class="eyebrow">Raid by raid</div><h2>The history</h2><p class="muted">One row per raid night, oldest first. This is where a single bad night shows.</p>
 <div class="scroll"><table class="wide"><thead><tr><th scope="col">Night</th><th scope="col">Raid</th><th scope="col">Boss pulls</th><th scope="col">On time</th><th scope="col">Flask</th><th scope="col">Food</th><th scope="col">Weapon</th><th scope="col" class="n">Farm deaths</th><th scope="col" class="n">Early deaths</th><th scope="col" class="n">First to die</th><th scope="col" class="n">Parses</th></tr></thead><tbody>
-<tr><th scope="row">Sun 13 Dec</th><td><a href="../../2026-12-13-onyxias-lair-YmnrAP7WHFgwQkj8/">Onyxia's Lair</a>, <a href="../../2026-12-13-barrow-deeps-2hMzfFgXnHPaRqWQ/">Barrow Deeps · Group 4</a></td><td>10 of 10</td><td>Yes</td><td><span class="cover"><span>0/10</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td><span class="cover"><span>8/10</span><span class="bar"><span class="" style="width:80%"></span></span></span></td><td><span class="cover"><span>0/10</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td class="n">0 <small>in 1</small></td><td class="n">4 <small>in 6</small></td><td class="n">3</td><td class="n">35, 8, 13, 6</td></tr>
+<tr><th scope="row">Sun 13 Dec</th><td><a href="../../2026-12-13-onyxias-lair-YmnrAP7WHFgwQkj8/">Onyxia's Lair</a></td><td>2 of 2</td><td>Yes</td><td><span class="cover"><span>0/2</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td><span class="cover"><span>2/2</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>0/2</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td class="n">0 <small>in 0</small></td><td class="n">1 <small>in 1</small></td><td class="n">0</td><td class="n">35</td></tr>
 <tr><th scope="row">Wed 16 Dec</th><td><a href="../../2026-12-16-hyjal-summit-bQHrfhZdCNaPktWD/">Hyjal Summit · Group 2</a></td><td>19 of 19</td><td>Yes</td><td><span class="cover"><span>9/19</span><span class="bar"><span class="" style="width:47%"></span></span></span></td><td><span class="cover"><span>6/19</span><span class="bar"><span class="" style="width:32%"></span></span></span></td><td><span class="cover"><span>0/19</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td class="n">2 <small>in 3</small></td><td class="n">2 <small>in 17</small></td><td class="n">0</td><td class="n">8, 18</td></tr>
 <tr><th scope="row">Sun 20 Dec</th><td><a href="../../2026-12-20-onyxias-lair-R41CbXJhmLQy7FwB/">Onyxia's Lair</a></td><td>1 of 1</td><td>Yes</td><td><span class="cover"><span>0/1</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td><span class="cover"><span>1/1</span><span class="bar"><span class="full" style="width:100%"></span></span></span></td><td><span class="cover"><span>0/1</span><span class="bar"><span class="" style="width:0%"></span></span></span></td><td class="n">1 <small>in 1</small></td><td class="n">0 <small>in 0</small></td><td class="n">0</td><td class="n">9</td></tr>
 </tbody></table></div></section>
-<footer><img src="../../../brand/img/bonobo-icon.jpg" alt="Bonobo guild icon">Facts from the public Warcraft Logs reports, no grades. Questions go to your class lead or an officer on Discord.</footer>
+<footer><img src="../../../brand/img/bonobo-icon.jpg" alt="Bonobo guild icon">Numbers from the public Warcraft Logs reports and the sign-ups in OXM. How each score is calculated is on every raider's page. Questions go to your class lead or an officer on Discord.</footer>
 </div></main>
 
 </html>
