@@ -15,6 +15,7 @@ propose a change to it.
 | `decisions/` | Every decision, open or settled, with its source |
 | `raids/` | One written report per raid night |
 | `reports/` | One generated page per raid night, made from the Warcraft Logs report, and `reports/raiders/`: the raiders compared across those nights. Don't edit by hand |
+| `pages/class-leads/` | Pages the class leads publish for their classes (rotation, mana, gear). Simulated or group-level only; a player's own numbers stay on Warcraft Logs |
 | `brand/theme.md` | The look for anything made for the guild; `pages/recruitment.html` is the reference |
 | `publishing.md` | What may appear here and in anything made from it. Read it before writing |
 
