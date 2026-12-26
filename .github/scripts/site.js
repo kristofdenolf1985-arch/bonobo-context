@@ -42,12 +42,15 @@ const night = (r) => {
   return `<li class="night"><a href="${esc(r.href)}"><span class="name">${esc(r.raid || r.name)}</span><span class="note">${esc(day(r.date))}</span></a>${progress}${stat(r.pulls, 'boss pulls')}${stat(r.wipes, 'wipes')}${stat(r.deaths, 'deaths')}</li>`;
 };
 const pages = list('pages', (n) => n.endsWith('.html')).map((n) => ({ href: `pages/${n}`, name: title(fs.readFileSync(path.join(root, 'pages', n), 'utf8'), n) }));
+// pages/class-leads/ holds what the class leads publish for their classes: a section of its own.
+const classLeads = list('pages/class-leads', (n) => n.endsWith('.html')).map((n) => ({ href: `pages/class-leads/${n}`, name: title(fs.readFileSync(path.join(root, 'pages', 'class-leads', n), 'utf8'), n) }));
 
 const sections = [
   { id: 'reports', eyebrow: 'After each raid night', title: 'Raid reports', intro: 'One page per raid night with the facts from the log, and the written summaries.',
     items: [...(hasRaiders ? [item('reports/raiders/', 'Raiders compared', 'Attendance, preparation and performance per character across the raid nights')] : []), ...reports.map(night), ...raids.map((r) => item(blob(r.file), `${r.raid}: written summary`, `${day(r.date)} · ${r.kills} kills, ${r.wipes} wipes`))],
     empty: 'No raid night has been written up yet.' },
   { id: 'pages', eyebrow: 'For members and applicants', title: 'Pages', intro: '', items: pages.map((p) => item(p.href, p.name.replace(/^Bonobo\s+/, ''))), empty: '' },
+  ...(classLeads.length ? [{ id: 'class-leads', eyebrow: 'From the class leads', title: 'Class leads', intro: 'Rotation, mana and gear notes per class.', items: classLeads.map((p) => item(p.href, p.name)), empty: '' }] : []),
   { id: 'handbook', eyebrow: 'How the guild works', title: 'Handbook', intro: '', items: [
     item(blob('guild.md'), 'The guild', 'Who we are, who decides what, timeline and history'),
     item(blob('expectations.md'), 'Expectations', 'What we ask of members and raiders, and the ranks'),
@@ -156,4 +159,4 @@ fs.mkdirSync(out, { recursive: true });
 for (const dir of ['pages', 'brand', 'reports']) if (fs.existsSync(path.join(root, dir))) fs.cpSync(path.join(root, dir), path.join(out, dir), { recursive: true });
 fs.writeFileSync(path.join(out, 'index.html'), html);
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
-console.log(`site written to ${path.relative(root, out) || out}: index.html, ${decisions.length} decisions, ${reports.length} report pages, ${pages.length} pages`);
+console.log(`site written to ${path.relative(root, out) || out}: index.html, ${decisions.length} decisions, ${reports.length} report pages, ${pages.length} pages, ${classLeads.length} class lead pages`);
